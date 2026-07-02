@@ -1,0 +1,18 @@
+# Büyük ikili dosyalar / üçüncü parti araçlar
+tools/
+wordlists/*.txt
+kernels/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Editör
+.vscode/
+*.swp
